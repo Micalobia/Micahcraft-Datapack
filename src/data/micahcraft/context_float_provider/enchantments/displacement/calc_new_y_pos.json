@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:max",
+    "inputs": [
+        -64,
+        {
+            "type": "minecraft:min",
+            "inputs": [
+                319,
+                "micahcraft:enchantments/displacement/calc_new_pos"
+            ]
+        }
+    ]
+}

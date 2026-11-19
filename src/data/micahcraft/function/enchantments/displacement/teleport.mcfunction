@@ -1,20 +1,11 @@
-execute store result score #X mk.math run data get entity @s Pos[0]
-execute store result score #Y mk.math run data get entity @s Pos[1]
-execute store result score #Z mk.math run data get entity @s Pos[2]
+execute store result score #Temp mk.math run data get entity @s Pos[0]
+execute store result storage micahcraft:displacement macro.x int 1 run compute entity @s float micahcraft:enchantments/displacement/calc_new_pos
 
-execute store result score #X_Inc mk.math run random value -8..8
-execute store result score #Y_Inc mk.math run random value -8..8
-execute store result score #Z_Inc mk.math run random value -8..8
+execute store result score #Temp mk.math run data get entity @s Pos[1]
+execute store result storage micahcraft:displacement macro.y int 1 run compute entity @s float micahcraft:enchantments/displacement/calc_new_y_pos
 
-scoreboard players operation #X mk.math += #X_Inc mk.math
-scoreboard players operation #Y mk.math += #Y_Inc mk.math
-scoreboard players operation #Z mk.math += #Z_Inc mk.math
-execute if score #Y mk.math matches ..-65 run scoreboard players set #Y mk.math -64
-execute if score #Y mk.math matches 320.. run scoreboard players set #Y mk.math 319
-
-execute store result storage micahcraft:displacement macro.x int 1 run scoreboard players get #X mk.math
-execute store result storage micahcraft:displacement macro.y int 1 run scoreboard players get #Y mk.math
-execute store result storage micahcraft:displacement macro.z int 1 run scoreboard players get #Z mk.math
+execute store result score #Temp mk.math run data get entity @s Pos[2]
+execute store result storage micahcraft:displacement macro.z int 1 run compute entity @s float micahcraft:enchantments/displacement/calc_new_pos
 
 execute store result score #Unsafe mk.math run function micahcraft:settings/data/get/basic {namespace:"enchantments",path:"displacement_safety"}
 execute \
