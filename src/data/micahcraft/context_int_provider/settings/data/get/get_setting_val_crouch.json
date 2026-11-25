@@ -1,0 +1,5 @@
+{
+    "type": "minecraft:mod",
+    "left": "micahcraft:settings/data/get/get_setting_val",
+    "right": 4
+}

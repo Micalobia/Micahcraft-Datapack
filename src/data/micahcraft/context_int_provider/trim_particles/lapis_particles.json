@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:mod",
+    "left": {
+        "type": "minecraft:add",
+        "inputs": [
+            {
+                "type": "minecraft:score",
+                "score": "mk.trim_particles.lapis",
+                "target": "this"
+            },
+            1
+        ]
+    },
+    "right": 5
+}

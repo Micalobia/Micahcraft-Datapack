@@ -1,6 +1,4 @@
-scoreboard players set #Phantom mk.math 72000
-scoreboard players operation #Phantom mk.math -= @s mk.hud.slept
-scoreboard players operation #Phantom mk.math /= #1200 mk.math
+execute store result score #Phantom mk.math run compute entity @s integer micahcraft:commands/hud/title/phantom
 $data modify storage micahcraft:hud display append value {text:"Phantom: ",color:"$(purple)"}
 $execute if score #Phantom mk.math matches ..0 run \
     data modify storage micahcraft:hud display append value {text:"Spawning",color:"$(red)"}

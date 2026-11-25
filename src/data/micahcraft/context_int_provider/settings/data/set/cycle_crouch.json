@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:floor_mod",
+    "left": {
+        "type": "minecraft:add",
+        "inputs": [
+            {
+                "type": "minecraft:score",
+                "score": "mk.math",
+                "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#mk.settings.before_value"
+                }
+            },
+            1
+        ]
+    },
+    "right": 3
+}

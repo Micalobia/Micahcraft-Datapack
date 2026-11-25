@@ -1,0 +1,19 @@
+{
+    "type": "mod",
+    "left": {
+        "type": "minecraft:add",
+        "inputs": [
+            {
+                "type": "minecraft:score",
+                "score": "mk.api.tps",
+                "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#ID"
+                }
+
+            },
+            1
+        ]
+    },
+    "right": 10
+}

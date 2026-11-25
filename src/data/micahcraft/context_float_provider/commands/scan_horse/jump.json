@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:sub",
+  "left": {
+    "type": "minecraft:add",
+    "inputs": [
+      {
+        "type": "minecraft:mul",
+        "inputs": [
+          -0.909,
+          {
+            "type": "minecraft:pow",
+            "base": {
+              "type": "minecraft:storage",
+              "storage": "micahcraft:commands/horse",
+              "path": "jump"
+            },
+            "exponent": 3
+          }
+        ]
+      },
+      {
+        "type": "minecraft:mul",
+        "inputs": [
+          5.359,
+          {
+            "type": "minecraft:pow",
+            "base": {
+              "type": "minecraft:storage",
+              "storage": "micahcraft:commands/horse",
+              "path": "jump"
+            },
+            "exponent": 2
+          }
+        ]
+      },
+      {
+        "type": "minecraft:mul",
+        "inputs": [
+          0.9,
+          {
+            "type": "minecraft:storage",
+            "storage": "micahcraft:commands/horse",
+            "path": "jump"
+          }
+        ]
+      }
+    ]
+  },
+  "right": 0.053
+}

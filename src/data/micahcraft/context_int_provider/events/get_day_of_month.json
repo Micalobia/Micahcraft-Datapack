@@ -1,0 +1,445 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:mod",
+      "left": {
+        "type": "minecraft:sub",
+        "left": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#Value"
+          },
+          "score": "mk.math"
+        },
+        "right": {
+          "type": "minecraft:number_dispatcher",
+          "cases": [
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 31,
+                  "max": 58
+                }
+              },
+              "value": 31
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 59,
+                  "max": 89
+                }
+              },
+              "value": 59
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 90,
+                  "max": 119
+                }
+              },
+              "value": 90
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 120,
+                  "max": 150
+                }
+              },
+              "value": 120
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 151,
+                  "max": 180
+                }
+              },
+              "value": 151
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 181,
+                  "max": 211
+                }
+              },
+              "value": 181
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 212,
+                  "max": 242
+                }
+              },
+              "value": 212
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 243,
+                  "max": 272
+                }
+              },
+              "value": 243
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 273,
+                  "max": 303
+                }
+              },
+              "value": 273
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 304,
+                  "max": 333
+                }
+              },
+              "value": 304
+            },
+            {
+              "condition": {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                  },
+                  "score": "mk.math"
+                },
+                "test": {
+                  "min": 334,
+                  "max": 364
+                }
+              },
+              "value": 334
+            }
+          ],
+          "default": 0
+        }
+      },
+      "right": {
+        "type": "minecraft:number_dispatcher",
+        "cases": [
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "max": 30
+              }
+            },
+            "value": 31
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 31,
+                "max": 58
+              }
+            },
+            "value": 28
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 59,
+                "max": 89
+              }
+            },
+            "value": 31
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 90,
+                "max": 119
+              }
+            },
+            "value": 30
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 120,
+                "max": 150
+              }
+            },
+            "value": 31
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 151,
+                "max": 180
+              }
+            },
+            "value": 30
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 181,
+                "max": 211
+              }
+            },
+            "value": 31
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 212,
+                "max": 242
+              }
+            },
+            "value": 31
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 243,
+                "max": 272
+              }
+            },
+            "value": 30
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 273,
+                "max": 303
+              }
+            },
+            "value": 31
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 304,
+                "max": 333
+              }
+            },
+            "value": 30
+          },
+          {
+            "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "#Value"
+                },
+                "score": "mk.math"
+              },
+              "test": {
+                "min": 334,
+                "max": 364
+              }
+            },
+            "value": 31
+          }
+        ],
+        "default": 31
+      }
+    },
+    1
+  ]
+}

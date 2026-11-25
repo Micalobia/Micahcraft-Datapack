@@ -1,5 +1,5 @@
 execute store result score #Day mk.math run time query day repetition
-scoreboard players operation #Day mk.math %= #8 mk.math
+execute store result score #Day mk.math run compute default integer micahcraft:commands/hud/title/moon
 $execute if score #Day mk.math matches 0 run data modify storage micahcraft:hud display append value {text:"Full Moon",color:"$(cyan)"}
 $execute if score #Day mk.math matches 1 run data modify storage micahcraft:hud display append value {text:"Waning gibbous",color:"$(cyan)"}
 $execute if score #Day mk.math matches 2 run data modify storage micahcraft:hud display append value {text:"Third quarter",color:"$(cyan)"}

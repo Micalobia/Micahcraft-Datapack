@@ -1,5 +1,5 @@
 execute store result score #Value mk.math run time query day repetition
-scoreboard players operation #Value mk.math %= #365 mk.math
+execute store result score #Value mk.math run compute default integer micahcraft:events/get_day_of_year
 execute if score #Value mk.math matches 0..30 run data modify storage micahcraft:time date.month set value "Jan"
 execute if score #Value mk.math matches 31..58 run data modify storage micahcraft:time date.month set value "Feb"
 execute if score #Value mk.math matches 59..89 run data modify storage micahcraft:time date.month set value "Mar"

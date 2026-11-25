@@ -4,4 +4,3 @@ scoreboard objectives add mk.hours_active dummy {text:"Playtime",color:"yellow",
 team add mk.playtime {text:"Playtime",color:"blue",bold:true,underlined:true}
 team modify mk.playtime color blue
 scoreboard objectives setdisplay sidebar.team.blue mk.hours_active
-scoreboard players set #72000 mk.math 72000

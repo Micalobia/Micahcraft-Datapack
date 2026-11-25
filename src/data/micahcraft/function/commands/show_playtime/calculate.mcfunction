@@ -1,1 +1,1 @@
-execute as @a run function micahcraft:commands/show_playtime/calculate/individual
+execute store result score @s mk.hours_active run compute entity @s integer micahcraft:commands/calc_playtime

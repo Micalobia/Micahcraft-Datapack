@@ -1,2 +1,2 @@
 scoreboard players enable @a ShowPlaytime
-function micahcraft:commands/show_playtime/calculate
+execute as @a run function micahcraft:commands/show_playtime/calculate

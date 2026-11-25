@@ -39,7 +39,3 @@ data modify storage micahcraft:settings enchantments set value {\
     hammer_crouch:4,\
     displacement_safety:16,\
 }
-
-scoreboard players set #2 mk.math 2
-scoreboard players set #4 mk.math 4
-scoreboard players set #5 mk.math 5

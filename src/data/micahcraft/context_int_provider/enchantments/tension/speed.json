@@ -1,0 +1,33 @@
+{
+    "type": "minecraft:mul",
+    "inputs": [
+        {
+            "type": "minecraft:score",
+            "score": "mk.math",
+            "target": {
+                "type": "minecraft:fixed",
+                "name": "#Temp"
+            }
+        },
+        {
+            "type": "minecraft:add",
+            "inputs": [
+                {
+                    "type": "minecraft:mul",
+                    "inputs": [
+                        {
+                            "type": "minecraft:score",
+                            "score": "mk.math",
+                            "target": {
+                                "type": "fixed",
+                                "name": "#Level"
+                            }
+                        },
+                        10
+                    ]
+                },
+                100
+            ]
+        }
+    ]
+}

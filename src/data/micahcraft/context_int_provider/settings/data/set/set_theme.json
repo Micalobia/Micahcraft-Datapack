@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:add",
+    "inputs": [
+        {
+            "type": "minecraft:score",
+            "score": "mk.settings.hud",
+            "target": "this"
+        },
+        "micahcraft:settings/data/set/set_value"
+    ]
+}
