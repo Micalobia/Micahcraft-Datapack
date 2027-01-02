@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:floor_div",
+    "left": {
+        "type": "minecraft:sub",
+        "left": 72000,
+        "right": {
+            "type": "minecraft:score",
+            "score": "mk.hud.slept",
+            "target": {
+                "type": "minecraft:context",
+                "target": "this"
+            }
+        }
+    },
+    "right": 1200
+}

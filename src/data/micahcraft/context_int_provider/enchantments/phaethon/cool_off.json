@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:floor_mod",
+    "left": {
+        "type": "minecraft:score",
+        "score": "mk.phaethon.cooldown",
+        "target": "this"
+    },
+    "right": 10
+}

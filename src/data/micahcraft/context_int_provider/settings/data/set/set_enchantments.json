@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:add",
+    "inputs": [
+        {
+            "type": "minecraft:score",
+            "score": "mk.settings.enchantments",
+            "target": "this"
+        },
+        "micahcraft:settings/data/set/set_value"
+    ]
+}

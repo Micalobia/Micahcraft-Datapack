@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:mod",
+    "left": {
+        "type": "minecraft:score",
+        "score": "mk.math",
+        "target": {
+            "type": "minecraft:fixed",
+            "name": "#Day"
+        }
+    },
+    "right": 8
+}

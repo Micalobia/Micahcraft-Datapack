@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:add",
+    "inputs": [
+        {
+            "type": "minecraft:floor_div",
+            "left": {
+                "type": "minecraft:score",
+                "score": "mk.math",
+                "target": {
+                    "type": "minecraft:fixed",
+                    "name": "#Value"
+                }
+            },
+            "right": 365
+        },
+        1
+    ]
+}

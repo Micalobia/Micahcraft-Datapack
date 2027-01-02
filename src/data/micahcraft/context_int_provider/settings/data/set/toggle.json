@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:mod",
+    "left": {
+        "type": "minecraft:floor_div",
+        "left": {
+            "type": "minecraft:score",
+            "score": "mk.math",
+            "target": {
+                "type": "minecraft:fixed",
+                "name": "#mk.settings.value"
+            }
+        },
+        "right": {
+            "type": "minecraft:score",
+            "score": "mk.math",
+            "target": {
+                "type": "minecraft:fixed",
+                "name": "#mk.settings.flag"
+            }
+        }
+    },
+    "right": 2
+}

@@ -12,7 +12,6 @@
         "micahcraft:commands/scan_horse/load",
         "micahcraft:commands/afk/load",
         "micahcraft:commands/hud/load",
-        "micahcraft:events/day_counter/load",
         "micahcraft:grave/load",
         "micahcraft:enchantments/spectre_shot/load",
         "micahcraft:enchantments/phaethon/load",

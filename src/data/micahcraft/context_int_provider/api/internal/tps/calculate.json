@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:div",
+    "left": 50000,
+    "right": {
+        "type": "minecraft:score",
+        "score": "mk.math",
+        "target": {
+            "type": "fixed",
+            "name": "#milliseconds"
+        }
+    }
+}

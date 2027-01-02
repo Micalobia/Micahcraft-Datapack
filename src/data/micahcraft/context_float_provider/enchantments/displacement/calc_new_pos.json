@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:add",
+    "inputs": [
+        {
+            "type": "minecraft:uniform",
+            "min": -8,
+            "max": 8
+        },
+        {
+            "type": "from_int",
+            "input": "micahcraft:get_math_from_scoreboard"
+        }
+    ]
+}

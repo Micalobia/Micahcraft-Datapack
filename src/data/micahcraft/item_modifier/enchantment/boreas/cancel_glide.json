@@ -5,7 +5,6 @@
         "minecraft:equippable": {
             "asset_id": "minecraft:elytra",
             "damage_on_hurt": false,
-            "equip_sound": "minecraft:intentionally_empty",
             "slot": "chest"
         }
     }

@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:floor_div",
+    "left": {
+        "type": "minecraft:mul",
+        "inputs": [
+            {
+                "type": "minecraft:mod",
+                "left": {
+                    "type": "minecraft:score",
+                    "score": "mk.math",
+                    "target": {
+                        "type": "minecraft:fixed",
+                        "name": "#Daytime"
+                    }
+                },
+                "right": 1000
+            },
+            3
+        ]
+    },
+    "right": 50
+}

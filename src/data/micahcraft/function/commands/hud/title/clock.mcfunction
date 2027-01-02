@@ -1,12 +1,6 @@
 execute store result score #Daytime mk.math run time query day
-scoreboard players operation #Hours mk.math = #Daytime mk.math
-scoreboard players operation #Hours mk.math /= #1000 mk.math
-scoreboard players add #Hours mk.math 6
-scoreboard players operation #Hours mk.math %= #24 mk.math
-scoreboard players operation #Minutes mk.math = #Daytime mk.math
-scoreboard players operation #Minutes mk.math %= #1000 mk.math
-scoreboard players operation #Minutes mk.math *= #3 mk.math
-scoreboard players operation #Minutes mk.math /= #50 mk.math
+execute store result score #Hours mk.math run compute default integer micahcraft:commands/hud/title/hours
+execute store result score #Minutes mk.math run compute default integer micahcraft:commands/hud/title/minutes
 scoreboard players operation #PM mk.math = #Hours mk.math
 scoreboard players operation #PM mk.math /= #12 mk.math
 execute store result score #24H mk.math run function micahcraft:settings/data/get/basic {namespace:"hud",path:"clock_mode"}

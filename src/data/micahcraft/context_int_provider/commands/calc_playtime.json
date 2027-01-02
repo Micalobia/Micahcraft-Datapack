@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:floor_div",
+    "left": {
+        "type": "minecraft:score",
+        "score": "mk.ticks_active",
+        "target": "this"
+    },
+    "right": 72000
+}
